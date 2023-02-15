@@ -1,1 +1,0 @@
-You can easily create a webhook telegram bot with this template
